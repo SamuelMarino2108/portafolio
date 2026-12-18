@@ -24,8 +24,8 @@ const PORTFOLIO = {
     },
     // `type` picks the badge: "wip" (in development) or "academic". Leave it out for none.
     projects: [
-      { id: "doorstep", stack: ["C#", ".NET 8", "ASP.NET Core", "xUnit", "Docker", "NuGet"], github: "https://github.com/SamuelMarino2108/doorstep-co", demo: "https://doorstep-co.onrender.com/" },
-      { id: "orders", stack: ["ASP.NET Core", "PostgreSQL", "JWT", "FluentValidation"], github: "https://github.com/SamuelMarino2108/order-management-api", demo: "#" },
+      { id: "doorstep", stack: ["C#", ".NET 8", "ASP.NET Core", "xUnit", "Docker", "NuGet"], github: "https://github.com/SamuelMarino2108/doorstep-co", demo: "https://doorstep-co.onrender.com/", api: "https://doorstep-co.onrender.com/swagger" },
+      { id: "orders", stack: [".NET 10", "ASP.NET Core", "EF Core", "PostgreSQL", "JWT", "React", "Docker"], github: "https://github.com/SamuelMarino2108/order-management-api", demo: "https://order-management-api-mu.vercel.app", api: "https://order-management-api-txv2.onrender.com/swagger" },
       { id: "ocr", stack: ["Google Apps Script", "Google Drive", "Google Sheets", "OCR"], github: "#", demo: "#" },
       {
         id: "routes",
@@ -76,6 +76,7 @@ const PORTFOLIO = {
       badges: { wip: "En desarrollo", academic: "Académico" },
       projectCode: "Código de {title} en GitHub",
       projectDemo: "Demo de {title}",
+      projectApi: "Documentación de la API de {title}",
       email: "Correo",
       whatsappHandle: "Escríbeme directamente",
       newTab: "(se abre en una pestaña nueva)",
@@ -183,6 +184,7 @@ const PORTFOLIO = {
       badges: { wip: "In development", academic: "Academic" },
       projectCode: "{title} source code on GitHub",
       projectDemo: "{title} demo",
+      projectApi: "{title} API documentation",
       email: "Email",
       whatsappHandle: "Message me directly",
       newTab: "(opens in a new tab)",
