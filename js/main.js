@@ -186,6 +186,9 @@
         const demo = hasLink(pr.demo)
           ? `<a class="btn" href="${esc(pr.demo)}" target="_blank" rel="noopener noreferrer" aria-label="${esc(fmt(ui.projectDemo, pr))}">Demo ${icon("arrow")}</a>`
           : "";
+        const api = hasLink(pr.api)
+          ? `<a class="btn" href="${esc(pr.api)}" target="_blank" rel="noopener noreferrer" aria-label="${esc(fmt(ui.projectApi, pr))}">API ${icon("arrow")}</a>`
+          : "";
         return `
         <li class="project reveal">
           <article class="project__inner" aria-labelledby="project-${num}">
@@ -196,7 +199,7 @@
             <h3 class="project__title" id="project-${num}">${esc(pr.title)}</h3>
             <p class="project__desc">${esc(pr.description)}</p>
             ${chips(pr.stack)}
-            ${github || demo ? `<div class="project__links">${github}${demo}</div>` : ""}
+            ${github || demo || api ? `<div class="project__links">${github}${demo}${api}</div>` : ""}
           </article>
         </li>`;
       })
